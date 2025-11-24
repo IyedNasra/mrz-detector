@@ -1,0 +1,5 @@
+2025-11-06 12:49:16,545 - DEBUG - Script directory: /app
+2025-11-06 12:49:16,545 - DEBUG - Absolute image filepath: /app/img/c0992555d01909501adb88cd453cfe51
+2025-11-06 12:49:16,545 - DEBUG - Running command: node /app/run/getMrz.js --file /app/img/c0992555d01909501adb88cd453cfe51
+2025-11-06 12:49:17,087 - DEBUG - Expecting cropped image at: /app/img/out/crop/c0992555d01909501adb88cd453cfe51.png
+2025-11-06 12:49:17,087 - ERROR - Cropped image not found.

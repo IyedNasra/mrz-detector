@@ -1,5 +1,14 @@
 {
+  "name": "mrz-detection",
+  "version": "1.0.0",
+  "description": "A simple MRZ detection API",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
   "dependencies": {
+    "express": "^4.17.1",
+    "multer": "^1.4.2",
     "mrz": "^3.4.0",
     "mrz-detection": "^0.4.1"
   }
